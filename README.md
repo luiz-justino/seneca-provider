@@ -1,16 +1,136 @@
-![Seneca Gateway](http://senecajs.org/files/assets/seneca-logo.png)
+![Seneca](http://senecajs.org/files/assets/seneca-logo.png)
+> A [Seneca.js](http://senecajs.org) plugin
 
-> _Seneca Gateway_ is a plugin for [Seneca](http://senecajs.org)
+# @seneca/provider
 
-Handle incoming messages within other frameworks.
-
-[![npm version](https://img.shields.io/npm/v/@seneca/gateway.svg)](https://npmjs.com/package/@seneca/gateway)
-[![build](https://github.com/senecajs/seneca-gateway/actions/workflows/build.yml/badge.svg)](https://github.com/senecajs/seneca-gateway/actions/workflows/build.yml)
-[![Coverage Status](https://coveralls.io/repos/github/senecajs/seneca-gateway/badge.svg?branch=main)](https://coveralls.io/github/senecajs/seneca-gateway?branch=main)
-[![Known Vulnerabilities](https://snyk.io/test/github/fastify/fastify/badge.svg)](https://snyk.io/test/github/fastify/fastify)
-[![DeepScan grade](https://deepscan.io/api/teams/5016/projects/19453/branches/505563/badge/grade.svg)](https://deepscan.io/dashboard#view=project&tid=5016&pid=19453&bid=505563)
-[![Maintainability](https://api.codeclimate.com/v1/badges/9d54b38a991fe7b92a43/maintainability)](https://codeclimate.com/github/senecajs/seneca-gateway/maintainability)
+[![npm version](https://img.shields.io/npm/v/@seneca/provider.svg)](https://npmjs.com/package/@seneca/provider)
+[![build](https://github.com/senecajs/seneca-provider/actions/workflows/build.yml/badge.svg)](https://github.com/senecajs/seneca-provider/actions/workflows/build.yml)
+[![Known Vulnerabilities](https://snyk.io/test/github/senecajs/seneca-provider/badge.svg)](https://snyk.io/test/github/senecajs/seneca-provider)
+[![Coverage Status](https://coveralls.io/repos/github/senecajs/seneca-provider/badge.svg?branch=main)](https://coveralls.io/github/senecajs/seneca-provider?branch=main)
+[![DeepScan grade](https://deepscan.io/api/teams/5016/projects/19459/branches/505694/badge/grade.svg)](https://deepscan.io/dashboard#view=project&tid=5016&pid=19459&bid=505694)
+[![Maintainability](https://api.codeclimate.com/v1/badges/ee603417bbb953d35ebe/maintainability)](https://codeclimate.com/github/senecajs/seneca-provider/maintainability)
 
 | ![Voxgig](https://www.voxgig.com/res/img/vgt01r.png) | This open source module is sponsored and supported by [Voxgig](https://www.voxgig.com). |
 |---|---|
 
+## Install
+
+```sh
+$ npm install @seneca/provider
+```
+
+## Quick Example
+
+```js
+
+// Setup - get the key value (<SECRET>) separately from a vault or
+// environment variable.
+Seneca()
+  .use('provider')
+
+
+```
+
+## More Examples
+
+See [test/](test/) for more usage examples.
+
+## Motivation
+
+A [Seneca.js](http://senecajs.org) plugin.
+
+## Support
+
+If you're using this module and need help, you can:
+
+- Post a [github issue](https://github.com/senecajs/seneca-provider/issues)
+- Tweet to [@senecajs](http://twitter.com/senecajs)
+- Ask on the [Gitter](https://gitter.im/senecajs/seneca)
+
+## API
+
+### Options
+
+*None.*
+
+
+<!--END:options-->
+
+<!--START:action-list-->
+
+### Action Patterns
+
+* [get:key,sys:provider](#-getkeysysprovider-)
+* [get:keymap,sys:provider](#-getkeymapsysprovider-)
+* [list:provider,sys:provider](#-listprovidersysprovider-)
+
+
+<!--END:action-list-->
+
+<!--START:action-desc-->
+
+### Action Descriptions
+
+### &laquo; `get:key,sys:provider` &raquo;
+
+No description provided.
+
+
+
+----------
+### &laquo; `get:keymap,sys:provider` &raquo;
+
+No description provided.
+
+
+
+----------
+### &laquo; `list:provider,sys:provider` &raquo;
+
+No description provided.
+
+
+
+----------
+
+
+<!--END:action-desc-->
+
+### Provider Plugins
+
+* [@seneca/apimatic-provider](https://github.com/senecajs/seneca-apimatic-provider) - Apimatic API.
+* [@seneca/branchio-provider](https://github.com/senecajs/seneca-branchio-provider) - Branchio API.
+* [@seneca/checklyhq-provider](https://github.com/senecajs/seneca-checklyhq-provider) - Checkly API.
+* [@seneca/customerio-provider](https://github.com/senecajs/seneca-customerio-provider) - Customerio API.
+* [@seneca/eventbrite-provider](https://github.com/senecajs/seneca-eventbrite-provider) - Eventbrite API.
+* [@seneca/evervault-provider](https://github.com/senecajs/seneca-evervault-provider) - Evervault API.
+* [@seneca/gcal-provider](https://github.com/senecajs/seneca-gcal-provider) - Google Calendar API.
+* [@seneca/github-provider](https://github.com/senecajs/seneca-github-provider) - GitHub API.
+* [@seneca/gitlab-provider](https://github.com/senecajs/seneca-gitlab-provider) - GitLab API.
+* [@seneca/hubspot-provider](https://github.com/senecajs/seneca-hubspot-provider) - HubSpot API.
+* [@seneca/meetup-provider](https://github.com/senecajs/seneca-meetup-provider) - Meetup API.
+* [@seneca/mixpanel-provider](https://github.com/senecajs/seneca-mixpanel-provider) - Mixpanel API.
+* [@seneca/nordigen-provider](https://github.com/senecajs/seneca-nordigen-provider) - Nordigen API.
+* [@seneca/notion-provider](https://github.com/senecajs/seneca-notion-provider) - Notion.so API.
+* [@seneca/orbit-provider](https://github.com/senecajs/seneca-orbit-provider) - Orbit API.
+* [@seneca/salesforce-provider](https://github.com/senecajs/seneca-salesforce-provider) - SalesForce API.
+* [@seneca/stytch-provider](https://github.com/senecajs/seneca-stytch-provider) - Stytch API.
+* [@seneca/tangocard-provider](https://github.com/senecajs/seneca-tangocard-provider) - Tangocard API.
+* [@seneca/trello-provider](https://github.com/senecajs/seneca-trello-provider) - Trello API.
+* [@seneca/typeform-provider](https://github.com/senecajs/seneca-typeform-provider) - Typeform API.
+* [@seneca/vercel-provider](https://github.com/senecajs/seneca-vercel-provider) - Vercel API.
+* [@seneca/webflow-provider](https://github.com/senecajs/seneca-webflow-provider) - Webflow API.
+* [@seneca/zoom-provider](https://github.com/senecajs/seneca-zoom-provider) - Zoom API.
+
+## Contributing
+
+The [Senecajs org](https://github.com/senecajs/) encourages open participation. If you feel you can help in any way, be it with documentation, examples, extra testing, or new features please get in touch.
+
+The [SenecaJS org](http://senecajs.org/) encourages participation. If you feel you can help in any way, be
+it with bug reporting, documentation, examples, extra testing, or new features, feel free
+to [create an issue](https://github.com/senecajs/seneca-maintain/issues/new), or better yet - [submit a Pull Request](https://github.com/senecajs/seneca-maintain/pulls). For more
+information on contribution, please see our [Contributing Guide](http://senecajs.org/contribute).
+
+## Background
+
+Check out the SenecaJS roadmap [here](https://senecajs.org/roadmap/)!
